@@ -2,3 +2,6 @@
 ### User Guide
   - [Installing](https://github.com/kylrs/gagbot.js/wiki/Installation)
   - [Configuring](https://github.com/kylrs/gagbot.js/wiki/Configuration)
+
+### Documentation
+  - [Versioning](https://github.com/kylrs/gagbot.js/wiki/Versioning)
