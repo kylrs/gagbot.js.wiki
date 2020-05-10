@@ -4,10 +4,13 @@
  - Install `npm`
  
 # Installation
+
+**First:**
+
   1. [Create a Discord Application and get a Bot Token](https://discord.com/developers/docs/intro#bots-and-apps)
   2. Invite the bot to your server.
   
-  **In Git Bash:**
+**Then, in Git Bash:**
   
   3. Clone the repo
   
