@@ -5,3 +5,4 @@
 
 **Documentation**
   - [Versioning](https://github.com/kylrs/gagbot.js/wiki/Versioning)
+  - [Code Style](https://github.com/kylrs/gagbot.js/wiki/Code%20Style)
