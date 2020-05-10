@@ -1,10 +1,9 @@
-# Installing GaGBot
-## Prerequisites
+# Prerequisites
  - Install `git`
  - Install `node`, version 14.0.0 or later
  - Install `npm`
  
-## Installation
+# Installation
   1. [Create a Discord Application and get a Bot Token](https://discord.com/developers/docs/intro#bots-and-apps)
   2. Invite the bot to your server.
   
