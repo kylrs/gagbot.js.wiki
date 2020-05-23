@@ -32,11 +32,19 @@ The `greet` module is designed to facilitate a "waiting room" channel, where new
 | Name | Arguments | Description | Permission Node | Default |
 | ---- | --------- | ----------- | --------------- | ------- |
 | greet | `user` | Send a greeting message to the user. | `gagbot:greet:send` | false |
-| greetmessage | `str:message` | Set the greeting message to use to greet users. | `gagbot:greet:set` | false |
+| greetmessage | `str:message` | Set the greeting message to use to greet users. Details below. | `gagbot:greet:set` | false |
 | greetchannel | `channel` | Set the channel in which to automatically greet new users. | `gagbot:greet:set` | false |
 | greetdelete | | Stop greeting users, and reset greeting-related config. | `gagbot:greet:delete` | false |
 | greetrole | `role` | Set the role to add to members when `!am` is used. | `gagbot:greet:set` | false |
 | am | `user` | Add the role set by `!greetrole` to the tagged user. | `gagbot:greet:addmember` | false |
+
+When you use `!greetmessage` to set the greeting message, the `message` string can contain any of the following "tags", which will be replaced by a value related to the user being greeted.
+
+| Tag | Replacement | Example |
+| --- | ----------- | ------- |
+| `{{tag}}` | Mention the user. | @Kay |
+| `{{username}}` | The user's username. | kylrs |
+| `{{discriminator}}` | 2154 |
 
 ### Other Functionality
 - Automatically greets new users
