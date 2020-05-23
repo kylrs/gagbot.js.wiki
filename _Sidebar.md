@@ -1,6 +1,5 @@
 ## Contents
 **User Guide**
-  - [Installing](https://github.com/kylrs/gagbot.js/wiki/Installation)
   - [Configuring](https://github.com/kylrs/gagbot.js/wiki/Configuration)
   - [Permissions](https://github.com/kylrs/gagbot.js/wiki/Permissions)
   - [Modules Reference](https://github.com/kylrs/gagbot.js/wiki/Modules%20Reference)
