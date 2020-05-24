@@ -44,7 +44,7 @@ When you use `!greetmessage` to set the greeting message, the `message` string c
 | --- | ----------- | ------- |
 | `{{tag}}` | Mention the user. | @Kay |
 | `{{username}}` | The user's username. | kylrs |
-| `{{discriminator}}` | The number after someone's username | 2154 |
+| `{{discriminator}}` | The number after their username. | 2154 |
 
 ### Other Functionality
 - Automatically greets new users
