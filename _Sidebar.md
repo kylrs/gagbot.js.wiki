@@ -5,6 +5,7 @@
 - [Modules Reference](https://github.com/kylrs/gagbot.js/wiki/Modules%20Reference)
     - [`core`](https://github.com/kylrs/gagbot.js/wiki/Modules%20Reference#core)
     - [`greet`](https://github.com/kylrs/gagbot.js/wiki/Modules%20Reference#greet)
+    - [`reactionroles`](https://github.com/kylrs/gagbot.js/wiki/Modules%20Reference#reactionroles)
 
 **Technical Documentation**
 - [Versioning](https://github.com/kylrs/gagbot.js/wiki/Versioning)
