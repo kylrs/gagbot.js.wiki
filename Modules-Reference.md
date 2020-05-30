@@ -3,6 +3,7 @@
 The following is a list of official modules implemented by GaGBot, along with commands and other functionality included in those modules.
 
 ## `core`
+Added in `r20.1.0`.
 
 The `core` module is always enabled. It handles basic functionality like handling commands, bot startup, and permissions.
 
@@ -25,6 +26,7 @@ The `core` module is always enabled. It handles basic functionality like handlin
 - Permissions
 
 ## `greet`
+Added in `r20.2.0`.
 
 The `greet` module is designed to facilitate a "waiting room" channel, where new users will be greeted by the bot, and can then be added as members to the server by staff.
 
@@ -51,6 +53,7 @@ When you use `!greetmessage` to set the greeting message, the `message` string c
 - Automatically greets new users
 
 ## `reactionroles`
+Added in `r20.2.0`.
 
 Reaction Roles allow users to assign themselves roles by reacting to messages. Admins can create rolesets - mappings of emojis to roles - that can be bound to messages, turning them into react menus.
 
