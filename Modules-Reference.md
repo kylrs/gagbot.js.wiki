@@ -11,6 +11,7 @@ The `core` module is always enabled. It handles basic functionality like handlin
 | Name | Arguments | Description | Permission Node | Default |
 | ---- | --------- | ----------- | --------------- | ------- |
 | ping | | Reply with "Pong!" | `gagbot:core:ping` | true |
+| prefix | `[str:prefix]` | Show the prefix used to summon the bot in this guild. If a new prefix is specified, change the prefix for this guild. | `gagbot:core:ping` | true |
 | permset | `role` `str:node` `bool:allow` | Set a permission node for a role. | `gagbot:permission:set` | false |
 | permunset | `role` `str:node` | Revoke a permission node for a role. | `gagbot:permission:set` | false |
 | permclear | `role` | Revoke all permission nodes for a role. | `gagbot:permission:set` | false |
