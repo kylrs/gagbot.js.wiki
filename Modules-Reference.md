@@ -68,7 +68,7 @@ Reaction Roles allow users to assign themselves roles by reacting to messages. A
 | rrset list | `str:roleset` | List all entries in the roleset. | `gagbot:reactionroles:set` | false |
 | rrset togglex | `str:roleset` | Toggle whether multiple roles can be selected from the same menu. Initially `false`. | `gagbot:reactionroles:set` | false |
 | rrbind | `str:roleset` `channel` `id:message` | Add all roles from the roleset, and start granting roles when users use the reacts. | `gagbot:reactionroles:bind` | false |
-| rrunbind | `str:roleset` `channel` `id:message` | No longer grant roles when users use the reacts. | `gagbot:reactionroles:bind` | false |
+| rrunbind | `str:roleset` | No longer grant roles when users use the reacts. | `gagbot:reactionroles:bind` | false |
 | rrupdate | `str:roleset` | Make sure all the roles from the roleset are present on the bound message, and ensure that no extra reactions are present. | `gagbot:reactionroles:bind` | false |
 
 Where a command takes an `emoji`, you can also supply a string of the format `$abc_def` where `abc_def` is the name of a custom emoji provided by GaGBOT. A list of these emojis can be found [here](https://github.com/kylrs/gagbot.js/wiki/Custom-Emojis).
