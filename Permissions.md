@@ -4,7 +4,7 @@ GaGBot uses permissions to restrict access to the bot's functionality. Commands 
 
 ## Nodes explained
 
-A **node** is a string of lower-case words, separated by colons (`:`). For example, the node required to execute the `!ping` command is `gagbot:core:ping`. Nodes belonging to official gagbot.js modules will always be of the look like this: `gagbot:modulename:foo`, but anything following the format is valid.
+A **node** is a string of lower-case words, separated by colons (`:`). For example, the node required to execute the `!ping` command is `gagbot:core:ping`. Nodes belonging to official gagbot.js modules will always look like this: `gagbot:modulename:foo`, but anything following the format is valid.
 
 **Valid**:
 - `my:custom:node`
