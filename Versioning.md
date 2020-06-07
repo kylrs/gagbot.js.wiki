@@ -1,4 +1,4 @@
-We use MAJOR.MINOR.PATCH semantic versioning in two different flavours. One for versioning code, and the other for releases.
+We use semantic versioning in two different flavours. One for versioning code, and the other for releases.
 
   - Versioning Code
     - Where possible, all code must have labels indicating the iteration of the file. 
