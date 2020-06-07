@@ -29,5 +29,5 @@ When a node is granted using `permset`, it can optionally end in `:*`. This `*` 
 The more specific a node is, the higher priority it has. Even if `gagbot:*` is true, `gagbot:core:*` or `gagbot:core:ping` being `false` would prevent the user from using `!ping`. 
 
 ### Calculating permissions 
-When calculating who can use a command, GaGBot will iterate over a user's roles, starting at the *highest* ranked role. The first role encountered that has either been allowed or denied a permission node will be used to choose whether or not to allow the command to be executed. If no roles are found that possess the node, the command's default will be used.
+When calculating who can use a command, GaGBot will iterate over a user's roles, starting at the **highest** ranked role. The first role encountered that has *explicitly* been allowed or denied the relevant permission node will be used to choose whether or not to allow the command to be executed. If no roles are found that possess the node, the command's default will be used.
 
