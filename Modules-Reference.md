@@ -25,6 +25,33 @@ The `core` module is always enabled. It handles basic functionality like handlin
 - Bot loading
 - Permissions
 
+
+## `logging`
+Added in `r20.2.0`.
+
+This module allows server admins to keep track of certain events that take place in the server, by having them logged to configured channels.
+
+### Commands
+| Name | Arguments | Description | Permission Node | Default |
+| ---- | --------- | ----------- | --------------- | ------- |
+| log set | `channel` `types`* | Set which `types` of event to log in the specified `channel`. | `gagbot:logging:channel` | false |
+| log check | `channel` | Check which types of event are logged in the specified `channel`. | `gagbot:logging:channel` | false |
+| log list |  | Display a list of all log channels, and which events they track. | `gagbot:logging:channel` | false |
+| log delete | `channel` | Stop logging events in the specified `channel`. | `gagbot:logging:channel` | false |
+
+\* The `types` argument should be a list of one or more event types, separated by whitespace, e.g. `!log set #logging member message`. The available event types are as follows:
+
+- `member`
+    - When a new user joins the server
+    - When a user leaves the server
+- `message`
+    - When a user edits their message
+    - When a message is deleted
+- `voice`
+    - When a user joins a voice channel
+    - When a user leaves a voice channel
+    - When a user moves from one voice channel to another
+
 ## `greet`
 Added in `r20.2.0`.
 
