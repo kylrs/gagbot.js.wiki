@@ -26,6 +26,18 @@ The `core` module is always enabled. It handles basic functionality like handlin
 - Permissions
 
 
+## `admin`
+Added in `r20.2.0`.
+
+`admin` contains, well, admin commands - that is, features that might come in handy with the day-to-day running of a server.
+
+### Commands
+
+| Name | Arguments | Description | Permission Node | Default |
+| ---- | --------- | ----------- | --------------- | ------- |
+| purge | `[channel]` (`<count:num>` | `since <message>`) [`from <user>`] | Purge either the last `count` messages, or all messages since `message`. A maximum of 100 messages may be deleted at once. If a user is specified using `from <user>`, only messages from that user will be deleted. If a `channel` is specified, messages will be deleted from that channel, otherwise, the command effects the current channel. The bot will send a message to say it's deleting messages. Whilst that message exists, the bot is still deleting - it may take some time. | `gagbot:admin:purge` | false |
+
+
 ## `logging`
 Added in `r20.2.0`.
 
@@ -34,7 +46,7 @@ This module allows server admins to keep track of certain events that take place
 ### Commands
 | Name | Arguments | Description | Permission Node | Default |
 | ---- | --------- | ----------- | --------------- | ------- |
-| log set | `channel` `types`* | Set which `types` of event to log in the specified `channel`. | `gagbot:logging:channel` | false |
+| log set | `channel` `types...` | Set which `types` of event to log in the specified `channel`. This overwrites event types previously assigned to this channel. | `gagbot:logging:channel` | false |
 | log check | `channel` | Check which types of event are logged in the specified `channel`. | `gagbot:logging:channel` | false |
 | log list |  | Display a list of all log channels, and which events they track. | `gagbot:logging:channel` | false |
 | log delete | `channel` | Stop logging events in the specified `channel`. | `gagbot:logging:channel` | false |
