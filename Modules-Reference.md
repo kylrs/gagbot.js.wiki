@@ -35,7 +35,7 @@ Added in `r20.2.0`.
 
 | Name | Arguments | Description | Permission Node | Default |
 | ---- | --------- | ----------- | --------------- | ------- |
-| purge | `[channel]` (`<count:num>` | `since <message>`) [`from <user>`] | Purge either the last `count` messages, or all messages since `message`. A maximum of 100 messages may be deleted at once. If a user is specified using `from <user>`, only messages from that user will be deleted. If a `channel` is specified, messages will be deleted from that channel, otherwise, the command effects the current channel. The bot will send a message to say it's deleting messages. Whilst that message exists, the bot is still deleting - it may take some time. | `gagbot:admin:purge` | false |
+| purge | `[channel]` (`<count:num>` \| `since <message>`) [`from <user>`] | Purge either the last `count` messages, or all messages since `message`. A maximum of 100 messages may be deleted at once. If a user is specified using `from <user>`, only messages from that user will be deleted. If a `channel` is specified, messages will be deleted from that channel, otherwise, the command effects the current channel. The bot will send a message to say it's deleting messages. Whilst that message exists, the bot is still deleting - it may take some time. | `gagbot:admin:purge` | false |
 
 
 ## `logging`
